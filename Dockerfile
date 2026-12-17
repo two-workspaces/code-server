@@ -1,8 +1,8 @@
 # code-server (VS Code in the browser) for Railway: the official image, the tools most
 # projects need on a dev box, and an entrypoint that maps it onto Railway's port and volume.
-FROM node:26.13.1-trixie-slim AS node
+FROM node:26.15.0-trixie-slim AS node
 
-FROM codercom/code-server:4.146.0
+FROM codercom/code-server:4.151.0
 USER root
 # Compilers, Python and a few CLI tools. Anything else installs in a terminal with
 # `sudo apt-get install`, but only /home/coder survives a redeploy.

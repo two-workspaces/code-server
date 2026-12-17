@@ -41,7 +41,7 @@ code-server needs a long-running server with storage that survives restarts, a p
 - **Security:** the password protects a terminal with sudo. Keep it strong, and change it by editing `PASSWORD` (the service redeploys).
 - **Memory:** about 200 MB idle. It runs on the Free plan's 0.5 GB for editing and light builds; language servers for big projects and heavy builds want 1 to 2 GB. Railway counts the kernel's file cache as memory, so the template drops the cache of your home folder every 15 minutes.
 - **Updates:** a new code-server version comes with an update of this template; the in-app update check is off.
-- **Image:** `ghcr.io/two-workspaces/code-server`, built from this repository's Dockerfile on `codercom/code-server:4.145.2`.
+- **Image:** `ghcr.io/two-workspaces/code-server`, built from this repository's Dockerfile on `codercom/code-server:4.151.0`.
 
 ## Why Deploy code-server on Railway?
 
